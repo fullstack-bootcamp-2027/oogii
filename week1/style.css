@@ -1,4 +1,59 @@
-.container
+body 
 {
-background-color: darkorange;
+background-color: aquamarine;
+margin: 0;
+font-family: Georgia, "Times New Roman", serif;
+line-height: 1.5rem;}
+.container 
+{
+display: grid;
+grid-template-columns: 1fr 2fr;
+width: 100%;             
+min-height: 1000px; 
+margin: 2rem auto;
+max-width: 1000px;
+box-shadow: 0 35px 55px rgba(0,0,0,0.1);
+background-color: #25395d;}
+.main1
+{
+position: relative;
+padding:40px ;
+color: azure;}
+.main1 img
+{
+position: relative;
+border-radius: 50%;
+width: 260px;
+height: 260px;}
+.main1 hr 
+{
+height: 2px;
+background-color: whitesmoke;}
+.main1 h2 
+{
+color: #fff;
+font-size: 1.5em;
+text-transform: uppercase;
+font-weight: 500;}
+.main2 
+{
+background-color: aliceblue;
+padding: 40px;
+color: #25395d;}
+.main2 h1 
+{
+color: darkblue;}
+.main2 h4
+{
+display:flex;
+flex-direction: row;
+margin: 20px 0;
 }
+ul 
+{
+position:relative ;
+padding-left: 1rem;}
+ul li
+{
+margin: 5px;
+font-weight: 500;}
